@@ -1,27 +1,27 @@
 [
     {
         "artwork_url": "https://i1.sndcdn.com/artworks-000171413017-iork47-large.jpg",
+        "caption": null,
         "commentable": true,
-        "comment_count": 514,
+        "comment_count": 418,
         "created_at": "2016-07-14T10:02:18Z",
         "description": "Premium Bundle, Vinyl Box, CD, Digital and Merch available at: http://store.vsnrecs.com   \nSpotify: http://spoti.fi/2anldC3  \nBeatport: http://btprt.dj/2aW1Bpr  \niTunes: http://geni.us/OuterEdges \nGoogle Play: http://goo.gl/L4slPK \n\n07/29 - Let it Roll Festival, Czech Republic\n08/16 - Sziget Festival, Hungary\n08/19 - Pukkelpop Festival, Belgium\n08/21 - Lowlands Festival, The Netherlands\n08/27 - SW4 Festival, United Kingdom\n09/02 - Outlook Festival, Croatia\n10/21 - ADE @ Melkweg, Amsterdam, The Netherlands\nTickets & Info: outer-edges.noisia.nl\nMore ‘Outer Edges’ dates to be announced. Check http://noisia.nl for our DJ schedule.\n\nhttp://noisia.nl\nfb.com/noisia \ntwitter.com/noisia_nl\nyoutube.com/user/noisiatv\ninstagram.com/noisia_official\n\n@visionrecordings\ntwitter.com/visionrecs\nfb.com/visionrecordings\ninstagram.com/visionrecordings\nplay.spotify.com/user/visionrecordings",
         "downloadable": false,
         "download_count": 0,
-        "download_url": null,
-        "duration": 195806,
+        "duration": 195781,
         "full_duration": 195806,
         "embeddable_by": "all",
         "genre": "VSN025",
-        "has_downloads_left": true,
+        "has_downloads_left": false,
         "id": 273627408,
         "kind": "track",
         "label_name": null,
-        "last_modified": "2019-01-31T23:36:39Z",
+        "last_modified": "2022-07-05T13:31:52Z",
         "license": "all-rights-reserved",
-        "likes_count": 13175,
+        "likes_count": 14221,
         "permalink": "voodoo",
         "permalink_url": "https://soundcloud.com/noisia/voodoo",
-        "playback_count": 449433,
+        "playback_count": 537451,
         "public": true,
         "publisher_metadata": {
             "id": 273627408,
@@ -32,14 +32,14 @@
         "purchase_title": "Outer Edges",
         "purchase_url": "http://outer-edges.noisia.nl",
         "release_date": null,
-        "reposts_count": 2025,
+        "reposts_count": 2017,
         "secret_token": null,
         "sharing": "public",
         "state": "finished",
         "streamable": true,
         "tag_list": "Electronic \"Bass Music\" Beats Noisia Voodoo \"Vision Recordings\"",
         "title": "Voodoo (Outer Edges)",
-        "uri": "https://api.soundcloud.com/tracks/273627408",
+        "uri": "https://api.soundcloud.com/tracks/soundcloud%3Atracks%3A273627408",
         "urn": "soundcloud:tracks:273627408",
         "user_id": 116681,
         "visuals": null,
@@ -48,83 +48,98 @@
         "media": {
             "transcodings": [
                 {
-                    "url": "https://api-v2.soundcloud.com/media/soundcloud:tracks:273627408/d35bd07a-3adb-4620-a876-7770f80ff48d/stream/hls",
-                    "preset": "mp3_0_0",
-                    "duration": 195806,
+                    "url": "https://api-v2.soundcloud.com/media/soundcloud:tracks:273627408/f85134d4-43b6-4f9b-96fc-63a99d7ead7a/stream/hls",
+                    "preset": "aac_160k",
+                    "duration": 195781,
                     "snipped": false,
                     "format": {
                         "protocol": "hls",
-                        "mime_type": "audio/mpeg"
+                        "mime_type": "audio/mp4; codecs=\"mp4a.40.2\""
                     },
-                    "quality": "sq"
+                    "quality": "sq",
+                    "is_legacy_transcoding": false
                 },
                 {
-                    "url": "https://api-v2.soundcloud.com/media/soundcloud:tracks:273627408/d35bd07a-3adb-4620-a876-7770f80ff48d/stream/progressive",
-                    "preset": "mp3_0_0",
-                    "duration": 195806,
-                    "snipped": false,
-                    "format": {
-                        "protocol": "progressive",
-                        "mime_type": "audio/mpeg"
-                    },
-                    "quality": "sq"
-                },
-                {
-                    "url": "https://api-v2.soundcloud.com/media/soundcloud:tracks:273627408/23d4e278-f8c0-4438-ace8-201dbd242a1c/stream/hls",
-                    "preset": "opus_0_0",
-                    "duration": 195806,
+                    "url": "https://api-v2.soundcloud.com/media/soundcloud:tracks:273627408/77465a40-d5d4-43ed-b400-132a9b9a1ee8/stream/hls",
+                    "preset": "aac_96k",
+                    "duration": 195781,
                     "snipped": false,
                     "format": {
                         "protocol": "hls",
-                        "mime_type": "audio/ogg; codecs=\"opus\""
+                        "mime_type": "audio/mp4; codecs=\"mp4a.40.2\""
                     },
-                    "quality": "sq"
+                    "quality": "lq",
+                    "is_legacy_transcoding": false
+                },
+                {
+                    "url": "https://api-v2.soundcloud.com/media/soundcloud:tracks:273627408/8d58cde1-1324-463f-9727-f9973e7cd1d6/stream/hls",
+                    "preset": "abr_sq",
+                    "duration": 195781,
+                    "snipped": false,
+                    "format": {
+                        "protocol": "hls",
+                        "mime_type": "audio/mpegurl"
+                    },
+                    "quality": "sq",
+                    "is_legacy_transcoding": false
                 }
             ]
         },
-        "monetization_model": "NOT_APPLICABLE",
-        "policy": "ALLOW",
+        "station_urn": "soundcloud:system-playlists:track-stations:273627408",
+        "station_permalink": "track-stations:273627408",
+        "track_authorization": "eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJnZW8iOiJBVCIsInN1YiI6IiIsInJpZCI6ImM1NWE1ZTUwLWE3ZjktNDk3NS1iOGY0LWUzYTg2Y2FmMDJjYSIsImlhdCI6MTc5NzYzMzU2NH0.svOBitSsd3crQvt8U89kADSyZJXJ_4kvq0lVKn0wXDQ",
+        "monetization_model": "BLACKBOX",
+        "policy": "MONETIZE",
         "user": {
-            "avatar_url": "https://i1.sndcdn.com/avatars-000451809714-n5njwk-large.jpg",
-            "first_name": "Outer",
-            "full_name": "Outer Edges",
+            "avatar_url": "https://i1.sndcdn.com/avatars-vZOLl17Y7j5aQ10J-b6zN5g-large.jpg",
+            "first_name": "",
+            "followers_count": 3937599,
+            "full_name": "",
             "id": 116681,
             "kind": "user",
-            "last_modified": "2018-12-10T09:16:30Z",
-            "last_name": "Edges",
+            "last_modified": "2026-09-17T09:00:42Z",
+            "last_name": "",
             "permalink": "noisia",
             "permalink_url": "https://soundcloud.com/noisia",
-            "uri": "https://api.soundcloud.com/users/116681",
+            "uri": "https://api.soundcloud.com/users/soundcloud%3Ausers%3A116681",
             "urn": "soundcloud:users:116681",
             "username": "NOISIA",
-            "verified": false,
+            "verified": true,
             "city": "",
-            "country_code": null
+            "country_code": null,
+            "badges": {
+                "pro": false,
+                "creator_mid_tier": false,
+                "pro_unlimited": true,
+                "verified": true
+            },
+            "station_urn": "soundcloud:system-playlists:artist-stations:116681",
+            "station_permalink": "artist-stations:116681"
         }
     },
     {
         "artwork_url": "https://i1.sndcdn.com/artworks-000173354569-ufyq5t-large.jpg",
+        "caption": null,
         "commentable": true,
-        "comment_count": 250,
+        "comment_count": 163,
         "created_at": "2016-07-26T10:51:55Z",
         "description": "Premium Bundle, Vinyl Box, CD, Digital and Merch available at: http://store.vsnrecs.com   \nSpotify: http://spoti.fi/2anldC3  \nBeatport: http://btprt.dj/2aW1Bpr  \niTunes: http://geni.us/OuterEdges \nGoogle Play: http://goo.gl/L4slPK \n\n07/29 - Let it Roll Festival, Czech Republic\n08/16 - Sziget Festival, Hungary\n08/19 - Pukkelpop Festival, Belgium\n08/21 - Lowlands Festival, The Netherlands\n08/27 - SW4 Festival, United Kingdom\n09/02 - Outlook Festival, Croatia\n10/21 - ADE @ Melkweg, Amsterdam, The Netherlands\nTickets & Info: http://outer-edges.noisia.nl\nMore ‘Outer Edges’ dates to be announced. Check http://noisia.nl for our DJ schedule.\n\nhttp://noisia.nl\nfb.com/noisia \ntwitter.com/noisia_nl\nyoutube.com/user/noisiatv\ninstagram.com/noisia_official\n\n@visionrecordings\ntwitter.com/visionrecs\nfb.com/visionrecordings\ninstagram.com/visionrecordings\nplay.spotify.com/user/visionrecordings",
         "downloadable": false,
         "download_count": 0,
-        "download_url": null,
-        "duration": 195257,
+        "duration": 195233,
         "full_duration": 195257,
         "embeddable_by": "all",
         "genre": "VS025",
-        "has_downloads_left": true,
+        "has_downloads_left": false,
         "id": 275415237,
         "kind": "track",
         "label_name": "Vision Recordings",
-        "last_modified": "2019-03-11T15:23:41Z",
+        "last_modified": "2022-05-07T22:26:58Z",
         "license": "all-rights-reserved",
-        "likes_count": 5644,
+        "likes_count": 5882,
         "permalink": "the-entangled",
         "permalink_url": "https://soundcloud.com/noisia/the-entangled",
-        "playback_count": 204422,
+        "playback_count": 232027,
         "public": true,
         "publisher_metadata": {
             "id": 275415237,
@@ -135,14 +150,14 @@
         "purchase_title": "Outer Edges",
         "purchase_url": "https://outer-edges.noisia.nl",
         "release_date": "2016-09-16T00:00:00Z",
-        "reposts_count": 831,
+        "reposts_count": 823,
         "secret_token": null,
         "sharing": "public",
         "state": "finished",
         "streamable": true,
         "tag_list": "Electronic \"Bass Music\" Beats Noisia \"The Entangled\" \"Outer Edges\"",
         "title": "The Entangled (Outer Edges)",
-        "uri": "https://api.soundcloud.com/tracks/275415237",
+        "uri": "https://api.soundcloud.com/tracks/soundcloud%3Atracks%3A275415237",
         "urn": "soundcloud:tracks:275415237",
         "user_id": 116681,
         "visuals": null,
@@ -151,163 +166,191 @@
         "media": {
             "transcodings": [
                 {
-                    "url": "https://api-v2.soundcloud.com/media/soundcloud:tracks:275415237/b59790f0-e904-4845-b97a-59219ebc8e97/stream/hls",
-                    "preset": "mp3_0_0",
-                    "duration": 195257,
+                    "url": "https://api-v2.soundcloud.com/media/soundcloud:tracks:275415237/c13b5fef-de2f-4176-ad97-fe8058fef066/stream/hls",
+                    "preset": "aac_160k",
+                    "duration": 195233,
                     "snipped": false,
                     "format": {
                         "protocol": "hls",
-                        "mime_type": "audio/mpeg"
+                        "mime_type": "audio/mp4; codecs=\"mp4a.40.2\""
                     },
-                    "quality": "sq"
+                    "quality": "sq",
+                    "is_legacy_transcoding": false
                 },
                 {
-                    "url": "https://api-v2.soundcloud.com/media/soundcloud:tracks:275415237/b59790f0-e904-4845-b97a-59219ebc8e97/stream/progressive",
-                    "preset": "mp3_0_0",
-                    "duration": 195257,
-                    "snipped": false,
-                    "format": {
-                        "protocol": "progressive",
-                        "mime_type": "audio/mpeg"
-                    },
-                    "quality": "sq"
-                },
-                {
-                    "url": "https://api-v2.soundcloud.com/media/soundcloud:tracks:275415237/7b79fbe1-4e49-41d5-aa36-0469270e777f/stream/hls",
-                    "preset": "opus_0_0",
-                    "duration": 195257,
+                    "url": "https://api-v2.soundcloud.com/media/soundcloud:tracks:275415237/eceffe7a-5282-47db-b191-d5599335419d/stream/hls",
+                    "preset": "aac_96k",
+                    "duration": 195233,
                     "snipped": false,
                     "format": {
                         "protocol": "hls",
-                        "mime_type": "audio/ogg; codecs=\"opus\""
+                        "mime_type": "audio/mp4; codecs=\"mp4a.40.2\""
                     },
-                    "quality": "sq"
+                    "quality": "lq",
+                    "is_legacy_transcoding": false
+                },
+                {
+                    "url": "https://api-v2.soundcloud.com/media/soundcloud:tracks:275415237/9591266c-6408-463f-a6d3-e59b944e7510/stream/hls",
+                    "preset": "abr_sq",
+                    "duration": 195233,
+                    "snipped": false,
+                    "format": {
+                        "protocol": "hls",
+                        "mime_type": "audio/mpegurl"
+                    },
+                    "quality": "sq",
+                    "is_legacy_transcoding": false
                 }
             ]
         },
-        "monetization_model": "NOT_APPLICABLE",
-        "policy": "ALLOW",
+        "station_urn": "soundcloud:system-playlists:track-stations:275415237",
+        "station_permalink": "track-stations:275415237",
+        "track_authorization": "eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJnZW8iOiJBVCIsInN1YiI6IiIsInJpZCI6IjcyYmEyNGIwLTQ2OTctNGM1Mi1hODIzLTA2MjUxOGU1ODNkOSIsImlhdCI6MTc5NzYzMzU2NH0.L-ueJ4Q-cgZOvIyvYydkvK3k-Kf4g9jmjEt06YNoLgQ",
+        "monetization_model": "BLACKBOX",
+        "policy": "MONETIZE",
         "user": {
-            "avatar_url": "https://i1.sndcdn.com/avatars-000451809714-n5njwk-large.jpg",
-            "first_name": "Outer",
-            "full_name": "Outer Edges",
+            "avatar_url": "https://i1.sndcdn.com/avatars-vZOLl17Y7j5aQ10J-b6zN5g-large.jpg",
+            "first_name": "",
+            "followers_count": 3937599,
+            "full_name": "",
             "id": 116681,
             "kind": "user",
-            "last_modified": "2018-12-10T09:16:30Z",
-            "last_name": "Edges",
+            "last_modified": "2026-09-17T09:00:42Z",
+            "last_name": "",
             "permalink": "noisia",
             "permalink_url": "https://soundcloud.com/noisia",
-            "uri": "https://api.soundcloud.com/users/116681",
+            "uri": "https://api.soundcloud.com/users/soundcloud%3Ausers%3A116681",
             "urn": "soundcloud:users:116681",
             "username": "NOISIA",
-            "verified": false,
+            "verified": true,
             "city": "",
-            "country_code": null
+            "country_code": null,
+            "badges": {
+                "pro": false,
+                "creator_mid_tier": false,
+                "pro_unlimited": true,
+                "verified": true
+            },
+            "station_urn": "soundcloud:system-playlists:artist-stations:116681",
+            "station_permalink": "artist-stations:116681"
         }
     },
     {
-        "artwork_url": "https://i1.sndcdn.com/artworks-000175160800-5mimp8-large.jpg",
+        "artwork_url": "https://i1.sndcdn.com/artworks-000174325481-2s68ca-large.jpg",
+        "caption": null,
         "commentable": true,
-        "comment_count": 136,
-        "created_at": "2016-08-06T17:22:55Z",
-        "description": "Premium Bundle, Vinyl Box, CD, Digital and Merch available at: http://store.vsnrecs.com \nSpotify: spoti.fi/2anldC3 \nBeatport: btprt.dj/2aW1Bpr \niTunes: geni.us/OuterEdges \nGoogle Play: goo.gl/L4slPK\n\n07/29 - Let it Roll Festival, Czech Republic\n08/16 - Sziget Festival, Hungary\n08/19 - Pukkelpop Festival, Belgium\n08/21 - Lowlands Festival, The Netherlands\n08/27 - SW4 Festival, United Kingdom\n09/02 - Outlook Festival, Croatia\n10/21 - ADE @ Melkweg, Amsterdam, The Netherlands\nTickets & Info: http://outer-edges.noisia.nl\nMore ‘Outer Edges’ dates to be announced. Check http://noisia.nl for our DJ schedule.\n\nhttp://noisia.nl\nfb.com/noisia \ntwitter.com/noisia_nl\nyoutube.com/user/noisiatv\ninstagram.com/noisia_official\n\n@visionrecordings\ntwitter.com/visionrecs\nfb.com/visionrecordings\ninstagram.com/visionrecordings\nplay.spotify.com/user/visionrecordings",
+        "comment_count": 354,
+        "created_at": "2016-08-01T16:53:40Z",
+        "description": "Premium Bundle, Vinyl Box, CD, Digital and Merch available at: http://store.vsnrecs.com   \nSpotify: http://spoti.fi/2anldC3  \nBeatport: http://btprt.dj/2aW1Bpr  \niTunes: http://geni.us/OuterEdges \nGoogle Play: http://goo.gl/L4slPK \n\n07/29 - Let it Roll Festival, Czech Republic\n08/16 - Sziget Festival, Hungary\n08/19 - Pukkelpop Festival, Belgium\n08/21 - Lowlands Festival, The Netherlands\n08/27 - SW4 Festival, United Kingdom\n09/02 - Outlook Festival, Croatia\n10/21 - ADE @ Melkweg, Amsterdam, The Netherlands\nTickets & Info: http://outer-edges.noisia.nl\nMore ‘Outer Edges’ dates to be announced. Check http://noisia.nl for our DJ schedule.\n\nhttp://noisia.nl\nfb.com/noisia \ntwitter.com/noisia_nl\nyoutube.com/user/noisiatv\ninstagram.com/noisia_official\n\n@visionrecordings\ntwitter.com/visionrecs\nfb.com/visionrecordings\ninstagram.com/visionrecordings\nplay.spotify.com/user/visionrecordings",
         "downloadable": false,
         "download_count": 0,
-        "download_url": null,
-        "duration": 218403,
-        "full_duration": 218403,
+        "duration": 237447,
+        "full_duration": 237475,
         "embeddable_by": "all",
         "genre": "VSN025",
-        "has_downloads_left": true,
-        "id": 277109642,
+        "has_downloads_left": false,
+        "id": 276346372,
         "kind": "track",
-        "label_name": "Vision Recordings",
-        "last_modified": "2017-11-17T20:59:12Z",
+        "label_name": null,
+        "last_modified": "2022-05-07T22:27:33Z",
         "license": "all-rights-reserved",
-        "likes_count": 3035,
-        "permalink": "stonewalled",
-        "permalink_url": "https://soundcloud.com/noisia/stonewalled",
-        "playback_count": 140268,
+        "likes_count": 9306,
+        "permalink": "get-deaded",
+        "permalink_url": "https://soundcloud.com/noisia/get-deaded",
+        "playback_count": 298591,
         "public": true,
         "publisher_metadata": {
-            "id": 277109642,
-            "urn": "soundcloud:tracks:277109642",
+            "id": 276346372,
+            "urn": "soundcloud:tracks:276346372",
             "artist": "Noisia",
-            "album_title": "Outer Edges",
-            "p_line": "2016 Vision Recordings",
-            "p_line_for_display": "℗ 2016 Vision Recordings"
+            "album_title": "Outer Edges"
         },
         "purchase_title": "Outer Edges",
         "purchase_url": "https://outer-edges.noisia.nl",
         "release_date": null,
-        "reposts_count": 425,
+        "reposts_count": 1555,
         "secret_token": null,
         "sharing": "public",
         "state": "finished",
         "streamable": true,
-        "tag_list": "Electronic Noisia StoneWalled \"Outer Edges\" \"Bass Music\" Beats",
-        "title": "Stonewalled (Outer Edges)",
-        "uri": "https://api.soundcloud.com/tracks/277109642",
-        "urn": "soundcloud:tracks:277109642",
+        "tag_list": "Electronic \"Drum & Bass\" Noisia \"Get Deaded\" \"Outer Edges\" \"Bass Music\" Beats",
+        "title": "Get Deaded (Outer Edges)",
+        "uri": "https://api.soundcloud.com/tracks/soundcloud%3Atracks%3A276346372",
+        "urn": "soundcloud:tracks:276346372",
         "user_id": 116681,
         "visuals": null,
-        "waveform_url": "https://wave.sndcdn.com/Pr3lEh5Gzjio_m.json",
-        "display_date": "2016-08-06T17:22:55Z",
+        "waveform_url": "https://wave.sndcdn.com/mHDnGAaU6ry0_m.json",
+        "display_date": "2016-08-01T16:53:40Z",
         "media": {
             "transcodings": [
                 {
-                    "url": "https://api-v2.soundcloud.com/media/soundcloud:tracks:277109642/e48dfe13-3410-43e7-8c30-f9ec60c44f1a/stream/hls",
-                    "preset": "mp3_0_0",
-                    "duration": 218403,
+                    "url": "https://api-v2.soundcloud.com/media/soundcloud:tracks:276346372/fbf8ded7-ed9e-450e-acb0-89aaceabe687/stream/hls",
+                    "preset": "aac_160k",
+                    "duration": 237447,
                     "snipped": false,
                     "format": {
                         "protocol": "hls",
-                        "mime_type": "audio/mpeg"
+                        "mime_type": "audio/mp4; codecs=\"mp4a.40.2\""
                     },
-                    "quality": "sq"
+                    "quality": "sq",
+                    "is_legacy_transcoding": false
                 },
                 {
-                    "url": "https://api-v2.soundcloud.com/media/soundcloud:tracks:277109642/e48dfe13-3410-43e7-8c30-f9ec60c44f1a/stream/progressive",
-                    "preset": "mp3_0_0",
-                    "duration": 218403,
-                    "snipped": false,
-                    "format": {
-                        "protocol": "progressive",
-                        "mime_type": "audio/mpeg"
-                    },
-                    "quality": "sq"
-                },
-                {
-                    "url": "https://api-v2.soundcloud.com/media/soundcloud:tracks:277109642/6c187001-45bc-4fa7-aec3-719f72c5361d/stream/hls",
-                    "preset": "opus_0_0",
-                    "duration": 218403,
+                    "url": "https://api-v2.soundcloud.com/media/soundcloud:tracks:276346372/9b2d8c1b-d174-40df-b434-0fa08d29a308/stream/hls",
+                    "preset": "aac_96k",
+                    "duration": 237447,
                     "snipped": false,
                     "format": {
                         "protocol": "hls",
-                        "mime_type": "audio/ogg; codecs=\"opus\""
+                        "mime_type": "audio/mp4; codecs=\"mp4a.40.2\""
                     },
-                    "quality": "sq"
+                    "quality": "lq",
+                    "is_legacy_transcoding": false
+                },
+                {
+                    "url": "https://api-v2.soundcloud.com/media/soundcloud:tracks:276346372/c177e02b-aee5-495a-9ecd-f7a287dace36/stream/hls",
+                    "preset": "abr_sq",
+                    "duration": 237447,
+                    "snipped": false,
+                    "format": {
+                        "protocol": "hls",
+                        "mime_type": "audio/mpegurl"
+                    },
+                    "quality": "sq",
+                    "is_legacy_transcoding": false
                 }
             ]
         },
-        "monetization_model": "NOT_APPLICABLE",
-        "policy": "ALLOW",
+        "station_urn": "soundcloud:system-playlists:track-stations:276346372",
+        "station_permalink": "track-stations:276346372",
+        "track_authorization": "eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJnZW8iOiJBVCIsInN1YiI6IiIsInJpZCI6ImRhMjhlOTI4LTFlZTQtNDcxZS1hZGRmLWJjMTA0Yzk1ZTc5MCIsImlhdCI6MTc5NzYzMzU2NH0.vvyqOuPEVQluLML3_cNnYc57lHh59dYWRI2KTfumsYw",
+        "monetization_model": "BLACKBOX",
+        "policy": "MONETIZE",
         "user": {
-            "avatar_url": "https://i1.sndcdn.com/avatars-000451809714-n5njwk-large.jpg",
-            "first_name": "Outer",
-            "full_name": "Outer Edges",
+            "avatar_url": "https://i1.sndcdn.com/avatars-vZOLl17Y7j5aQ10J-b6zN5g-large.jpg",
+            "first_name": "",
+            "followers_count": 3937599,
+            "full_name": "",
             "id": 116681,
             "kind": "user",
-            "last_modified": "2018-12-10T09:16:30Z",
-            "last_name": "Edges",
+            "last_modified": "2026-09-17T09:00:42Z",
+            "last_name": "",
             "permalink": "noisia",
             "permalink_url": "https://soundcloud.com/noisia",
-            "uri": "https://api.soundcloud.com/users/116681",
+            "uri": "https://api.soundcloud.com/users/soundcloud%3Ausers%3A116681",
             "urn": "soundcloud:users:116681",
             "username": "NOISIA",
-            "verified": false,
+            "verified": true,
             "city": "",
-            "country_code": null
+            "country_code": null,
+            "badges": {
+                "pro": false,
+                "creator_mid_tier": false,
+                "pro_unlimited": true,
+                "verified": true
+            },
+            "station_urn": "soundcloud:system-playlists:artist-stations:116681",
+            "station_permalink": "artist-stations:116681"
         }
     }
 ]

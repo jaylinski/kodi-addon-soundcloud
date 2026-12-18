@@ -134,10 +134,10 @@ class ApiV2(ApiInterface):
         return response
 
     def _extract_media_url(self, transcodings):
-        setting = self.settings.get("audio.format")
-        for codec in transcodings:
-            if self._is_preferred_codec(codec["format"], self.settings.AUDIO_FORMATS[setting]):
-                return codec["url"]
+        audio_format = self._get_audio_format()
+        for transcoding in transcodings:
+            if transcoding["preset"] == audio_format:
+                return transcoding["url"]
 
         # Fallback
         return transcodings[0]["url"] if len(transcodings) else None
@@ -268,6 +268,11 @@ class ApiV2(ApiInterface):
 
         return track
 
+    def _get_audio_format(self):
+        audio_format_id = self.settings.get("audio.format")
+
+        return self.settings.AUDIO_FORMATS.get(audio_format_id, self.settings.AUDIO_FORMATS["0"])
+
     @staticmethod
     def fetch_client_id():
         headers = {"Accept-Encoding": "gzip", "User-Agent": ApiV2.api_user_agent}
@@ -293,11 +298,6 @@ class ApiV2(ApiInterface):
             raise Exception("Failed to extract client key from js")
         else:
             raise Exception("Failed to extract js href from html")
-
-    @staticmethod
-    def _is_preferred_codec(codec, setting):
-        return codec["mime_type"] == setting["mime_type"] and \
-               codec["protocol"] == setting["protocol"]
 
     @staticmethod
     def _sanitize_url(url):

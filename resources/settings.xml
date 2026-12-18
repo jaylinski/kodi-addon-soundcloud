@@ -5,12 +5,11 @@
             <group id="1" label="30002">
                 <setting id="audio.format" type="integer" label="30003" help="">
                     <level>0</level>
-                    <default>2</default>
+                    <default>0</default>
                     <constraints>
                         <options>
-                            <option label="Opus (HLS)">0</option>
-                            <option label="mp3 (HLS)">1</option>
-                            <option label="mp3 (progressive)">2</option>
+                            <option label="AAC 160k (HLS)">0</option>
+                            <option label="AAC 96k (HLS)">1</option>
                         </options>
                     </constraints>
                     <control type="spinner" format="string"/>
