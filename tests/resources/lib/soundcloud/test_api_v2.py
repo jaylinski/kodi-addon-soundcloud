@@ -30,7 +30,7 @@ class ApiV2TestCase(TestCase):
     @staticmethod
     def _side_effect_settings_get(*args):
         if args[0] == "audio.format":
-            return "2"  # Default in settings (mp3 progressive)
+            return "0"  # Default in settings (AAC HLS)
         else:
             return DEFAULT
 
@@ -144,7 +144,7 @@ class ApiV2TestCase(TestCase):
         res = self.api.resolve_id(273627408)
 
         self.assertEqual(res.items[0].label, "Voodoo (Outer Edges)")
-        self.assertEqual(res.items[0].media, "https://api-v2.soundcloud.com/media/soundcloud:tracks:273627408/d35bd07a-3adb-4620-a876-7770f80ff48d/stream/progressive")
+        self.assertEqual(res.items[0].media, "https://api-v2.soundcloud.com/media/soundcloud:tracks:273627408/f85134d4-43b6-4f9b-96fc-63a99d7ead7a/stream/hls")
 
     def test_resolve_url(self):
         with open("./tests/mocks/api_v2_resolve_track.json") as f:
@@ -212,11 +212,22 @@ class ApiV2TestCase(TestCase):
             mock_data = f.read()
 
         self.api._do_request = Mock(return_value=json.loads(mock_data))
-        self.api.settings.get = Mock(return_value="0")
+        self.api.settings.get = Mock(return_value="1")
 
         res = self.api.resolve_id(1)
 
-        self.assertEqual(res.items[0].media, "https://api-v2.soundcloud.com/media/soundcloud:tracks:273627408/23d4e278-f8c0-4438-ace8-201dbd242a1c/stream/hls")
+        self.assertEqual(res.items[0].media, "https://api-v2.soundcloud.com/media/soundcloud:tracks:273627408/77465a40-d5d4-43ed-b400-132a9b9a1ee8/stream/hls")
+
+    def test_legacy_audio_format(self):
+        with open("./tests/mocks/api_v2_tracks.json") as f:
+            mock_data = f.read()
+
+        self.api._do_request = Mock(return_value=json.loads(mock_data))
+        self.api.settings.get = Mock(return_value="2")
+
+        res = self.api.resolve_id(1)
+
+        self.assertEqual(res.items[0].media, "https://api-v2.soundcloud.com/media/soundcloud:tracks:273627408/f85134d4-43b6-4f9b-96fc-63a99d7ead7a/stream/hls")
 
     def test_call(self):
         with open("./tests/mocks/api_v2_search_playlists_without_albums.json") as f:

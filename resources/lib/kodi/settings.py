@@ -1,18 +1,8 @@
 class Settings:
 
     AUDIO_FORMATS = {
-        "0": {
-            "mime_type": "audio/ogg; codecs=\"opus\"",
-            "protocol": "hls",
-        },
-        "1": {
-            "mime_type": "audio/mpeg",
-            "protocol": "hls",
-        },
-        "2": {
-            "mime_type": "audio/mpeg",
-            "protocol": "progressive",
-        }
+        "0": "aac_160k",
+        "1": "aac_96k",
     }
 
     APIV2_LOCALE = {
